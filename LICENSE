@@ -1,0 +1,24 @@
+
+---
+
+## docs/INSTALLATION.md
+
+```markdown
+# Installation Guide
+
+This guide helps you set up the Potato Disease Recognition System locally.
+
+## Prerequisites
+
+- Python 3.7 or later  
+- pip  
+- Virtual environment tool (venv, virtualenv, conda, etc.)  
+- (Optional) GPU & CUDA if you plan to train large models  
+
+## Steps
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/YashRahate/Potato_disease_recognition_System.git
+   cd Potato_disease_recognition_System
